@@ -28,7 +28,6 @@ if (isset($_POST['delete'])) {
 
     $id = $_POST['id'];
 
-
     $delete = $pdo->prepare("DELETE FROM users WHERE id = '$id'");
     $delete->execute();
 }

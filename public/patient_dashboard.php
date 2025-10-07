@@ -96,10 +96,10 @@ session_start();
             <a href="dashboard.php" class="block mt-6 mb-6 py-2 px-3 hover:bg-green-700 rounded">
                 <i class="fas fa-home mr-3"></i>Dashboard
             </a>
-            <a href="manage_user.php" class="block mt-6 mb-6 py-2 px-3 hover:bg-green-700 rounded">
+            <a href="appointment.php" class="block mt-6 mb-6 py-2 px-3 hover:bg-green-700 rounded">
                 <i class="fas fa-user mr-3"></i>My Appointments
             </a>
-            <a href="dashboard.php" class="block mt-6 mb-6 py-2 px-3 hover:bg-green-700 rounded">
+            <a href="profile.php" class="block mt-6 mb-6 py-2 px-3 hover:bg-green-700 rounded">
                 <i class="fas fa-file mr-3"></i>My Profile
             </a>
 
